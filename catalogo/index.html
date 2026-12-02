@@ -22,13 +22,16 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Las letras se cargan sin frenar la primera vista de la página -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" /></noscript>
+  <style>body{color:#2a241e;background:#fbf9f6;margin:0}.precarga{text-align:center;max-width:720px;margin:0 auto;padding:96px 24px 40px;font-family:Georgia,Times New Roman,serif;line-height:1.5}.precarga .logo{width:170px;height:auto;margin:0 auto 28px;display:block}.precarga h1{margin:0 0 12px;font-size:28px;font-weight:400}.precarga p{color:#6b6157;font-family:-apple-system,system-ui,sans-serif;font-size:15px}.precarga a{color:#a8854d}.precarga ul{text-align:left;padding:0;list-style:none}.precarga img:not(.logo){max-width:260px;height:auto;margin:16px auto;display:block}.precarga .cargando{border:3px solid #eadfcd;border-top-color:#a8854d;border-radius:50%;width:36px;height:36px;margin:24px auto;animation:.9s linear infinite girar}@keyframes girar{to{transform:rotate(360deg)}}</style>
   <script type="module" crossorigin src="/assets/tienda.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index.css">
   <script>if(!location.hash)history.replaceState(null,'','/#/catalogo'+location.search)</script>
 </head>
 <body>
-  <div id="root"><main style="max-width:900px;margin:0 auto;padding:120px 20px 40px;font-family:sans-serif">
+  <div id="root"><main class="precarga"><img class="logo" src="/img/logo-nebo.png" alt="NEBO PARFUMS" width="170" height="73"><div class="cargando"></div>
 <h1>Catálogo de perfumes originales en Colombia</h1>
 <p>332 fragancias de diseñador, nicho y árabes con envío gratis a toda Colombia.</p>
 <h2>Afnan</h2><ul><li><a href="/perfume/nv-032/">Afnan 9PM</a></li><li><a href="/perfume/nv-033/">Afnan 9PM Rebel</a></li><li><a href="/perfume/nv-055/">Afnan 9PM Night Out</a></li><li><a href="/perfume/nv-056/">Afnan 9PM Elixir</a></li><li><a href="/perfume/nv-057/">Afnan 9AM Dive</a></li><li><a href="/perfume/nv-058/">Afnan Supremacy Collector's Edition Pour Homme</a></li><li><a href="/perfume/nv-059/">Afnan Turathi Blue</a></li><li><a href="/perfume/nv-140/">Afnan 9AM</a></li><li><a href="/perfume/nv-141/">Afnan 9AM Pour Femme</a></li><li><a href="/perfume/nv-142/">Afnan 9PM Pour Femme</a></li><li><a href="/perfume/nv-143/">Afnan Supremacy Silver</a></li><li><a href="/perfume/nv-144/">Afnan Supremacy Noir</a></li><li><a href="/perfume/nv-145/">Afnan Supremacy Not Only Intense</a></li><li><a href="/perfume/nv-146/">Afnan Supremacy In Oud</a></li><li><a href="/perfume/nv-147/">Afnan Turathi Brown</a></li><li><a href="/perfume/nv-148/">Afnan Turathi Electric</a></li></ul>

@@ -1,0 +1,1 @@
+var e={numero:`3023902197`};export{e as t};

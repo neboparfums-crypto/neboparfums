@@ -22,13 +22,16 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Las letras se cargan sin frenar la primera vista de la página -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" /></noscript>
+  <style>body{color:#2a241e;background:#fbf9f6;margin:0}.precarga{text-align:center;max-width:720px;margin:0 auto;padding:96px 24px 40px;font-family:Georgia,Times New Roman,serif;line-height:1.5}.precarga .logo{width:170px;height:auto;margin:0 auto 28px;display:block}.precarga h1{margin:0 0 12px;font-size:28px;font-weight:400}.precarga p{color:#6b6157;font-family:-apple-system,system-ui,sans-serif;font-size:15px}.precarga a{color:#a8854d}.precarga ul{text-align:left;padding:0;list-style:none}.precarga img:not(.logo){max-width:260px;height:auto;margin:16px auto;display:block}.precarga .cargando{border:3px solid #eadfcd;border-top-color:#a8854d;border-radius:50%;width:36px;height:36px;margin:24px auto;animation:.9s linear infinite girar}@keyframes girar{to{transform:rotate(360deg)}}</style>
   <script type="module" crossorigin src="./assets/tienda.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"NEBO PARFUMS","url":"https://neboparfmus.com.co/","image":"https://neboparfmus.com.co/img/og-nebo.jpg","logo":"https://neboparfmus.com.co/img/logo-nebo.png","description":"Tienda en línea de perfumes 100% originales de diseñador, nicho y árabes en Colombia, con envío gratis.","telephone":"+57 302 390 2197","areaServed":"CO","address":{"@type":"PostalAddress","addressCountry":"CO"},"paymentAccepted":"Nequi","currenciesAccepted":"COP"}</script>
 </head>
 <body>
-  <div id="root"><main style="max-width:720px;margin:0 auto;padding:120px 20px;font-family:sans-serif"><h1>NEBO PARFUMS · Perfumes originales en Colombia</h1><p>Más de 330 perfumes 100% originales de diseñador, nicho y árabes. Envío gratis a toda Colombia y pago con Nequi.</p><p><a href="/catalogo/">Ver el catálogo completo</a></p></main></div>
+  <div id="root"><main class="precarga"><img class="logo" src="/img/logo-nebo.png" alt="NEBO PARFUMS" width="170" height="73"><div class="cargando"></div><h1>NEBO PARFUMS · Perfumes originales en Colombia</h1><p>Más de 330 perfumes 100% originales de diseñador, nicho y árabes. Envío gratis a toda Colombia y pago con Nequi.</p><p><a href="/catalogo/">Ver el catálogo completo</a></p></main></div>
   <!-- Registro de pedidos del alojamiento (Netlify Forms). No se muestra. -->
   <form name="pedidos" data-netlify="true" hidden>
     <input name="referencia" />
